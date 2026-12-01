@@ -1,6 +1,7 @@
 import { DM_Sans, Fraunces } from 'next/font/google';
 import './globals.css';
 import type { Metadata } from 'next';
+import { Analytics } from "@vercel/analytics/next";
 
 const dmSans = DM_Sans({
   subsets: ['latin'],
@@ -22,6 +23,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" className={`${dmSans.variable} ${fraunces.variable}`}>
       <body>
         <main>{children}</main>
+        <Analytics />
       </body>
     </html>
   );
